@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-label="MCP tools to git commands">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="720" height="320" fill="#f8fafc"/>
+  <text x="360" y="32" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">Five tools � familiar git under the hood</text>
+  <!-- MCP column -->
+  <text x="140" y="58" text-anchor="middle" fill="#64748b" font-size="12" font-family="Segoe UI, sans-serif">MCP tool</text>
+  <text x="520" y="58" text-anchor="middle" fill="#64748b" font-size="12" font-family="Segoe UI, sans-serif">git</text>
+  <!-- rows -->
+  <g font-family="ui-monospace, monospace" font-size="12">
+    <rect x="24" y="72" width="232" height="36" rx="8" fill="#ede9fe" filter="url(#shadow)"/>
+    <text x="140" y="95" text-anchor="middle" fill="#5b21b6">blame_narrative</text>
+    <path d="M 256 90 L 340 90" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="348" y="72" width="348" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="522" y="95" text-anchor="middle" fill="#0369a1">git blame -p -L&</text>
+
+    <rect x="24" y="124" width="232" height="36" rx="8" fill="#ede9fe" filter="url(#shadow)"/>
+    <text x="140" y="147" text-anchor="middle" fill="#5b21b6">symbol_history</text>
+    <path d="M 256 142 L 340 142" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="348" y="124" width="348" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="522" y="147" text-anchor="middle" fill="#0369a1">git log -L start,end:file</text>
+
+    <rect x="24" y="176" width="232" height="36" rx="8" fill="#ede9fe" filter="url(#shadow)"/>
+    <text x="140" y="199" text-anchor="middle" fill="#5b21b6">search_commit_history</text>
+    <path d="M 256 194 L 340 194" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="348" y="176" width="348" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="522" y="199" text-anchor="middle" fill="#0369a1">git log -G / --grep</text>
+
+    <rect x="24" y="228" width="232" height="36" rx="8" fill="#ede9fe" filter="url(#shadow)"/>
+    <text x="140" y="251" text-anchor="middle" fill="#5b21b6">find_bug_introduction</text>
+    <path d="M 256 246 L 340 246" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="348" y="228" width="348" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="522" y="251" text-anchor="middle" fill="#0369a1">git log -S pattern</text>
+
+    <rect x="24" y="280" width="232" height="36" rx="8" fill="#ede9fe" filter="url(#shadow)"/>
+    <text x="140" y="303" text-anchor="middle" fill="#5b21b6">hotspot_report</text>
+    <path d="M 256 298 L 340 298" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="348" y="280" width="348" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="522" y="303" text-anchor="middle" fill="#0369a1">git log --name-only + heuristics</text>
+  </g>
+</svg>
