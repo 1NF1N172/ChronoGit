@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ChronoGit-MCP
 A local MCP server that gives coding agents git archaeology powers, helping them understand why code exists, trace when bugs were introduced, investigate past fixes, and see how the codebase evolved over time.
 =======
@@ -14,7 +13,7 @@ A local MCP server that gives coding agents git archaeology powers, helping them
   <a href="https://github.com/1NF1N172/ChronoGit-MCP/actions"><img src="https://github.com/1NF1N172/ChronoGit-MCP/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
 </p>
 
-# git-timeline-mcp
+# ChronoGit-MCP(git-timeline-mcp)
 
 **Give your coding agent git archaeology powers.**
 
@@ -32,7 +31,7 @@ in your repo — and turns its output into structured, agent-friendly JSON.
 
 ```mermaid
 flowchart LR
-  A["Coding agent\n(Cursor / Claude)"] -->|MCP tools| B["git-timeline-mcp"]
+  A["Coding agent\n(Cursor / Claude)"] -->|MCP tools| B["ChronoGit-MCP"]
   B -->|subprocess| C["git blame / log / -S / -G"]
   C --> D["Your repo\n(local disk)"]
   B -->|compact JSON| A
