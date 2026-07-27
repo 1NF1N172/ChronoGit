@@ -1,6 +1,5 @@
 # ChronoGit-MCP
-A local MCP server that gives coding agents git archaeology powers, helping them understand why code exists, trace when bugs were introduced, investigate past fixes, and see how the codebase evolved over time.
-=======
+
 <p align="center">
   <img src="docs/banner.svg" alt="git-timeline-mcp — git archaeology for coding agents" width="920"/>
 </p>
