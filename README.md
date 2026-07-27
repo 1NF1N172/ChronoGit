@@ -196,4 +196,3 @@ merge/rebase-aware history, cross-branch comparison, co-change analysis).
 ## License
 
 [Apache License 2.0](LICENSE)
->>>>>>> 3cd4f1b (Initial release: git archaeology MCP server)
