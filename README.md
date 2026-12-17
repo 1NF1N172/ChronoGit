@@ -61,10 +61,6 @@ instead of raw porcelain text.
 
 ## Tools
 
-<p align="center">
-  <img src="docs/tool-map.svg" alt="Diagram: five MCP tools mapped to git commands" width="720"/>
-</p>
-
 | Tool | What it answers |
 |---|---|
 | `blame_narrative` | "Who touched these lines, and why?" — groups contiguous lines by commit with message + any `#issue` refs. |
